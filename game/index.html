@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonpatch — The Aviary Hall</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #05080e;
+      overflow: hidden;
+      font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #game {
+      display: block;
+      width: min(100vw, calc(100vh * 1.6));
+      height: min(100vh, calc(100vw / 1.6));
+      background: #0a0f17;
+      outline: none;
+      cursor: crosshair;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1024" height="640" tabindex="0" aria-label="Moonpatch stealth game"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

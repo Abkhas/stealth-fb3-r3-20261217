@@ -1,0 +1,66 @@
+// 48 named galleries. Each gallery has 8 moon cycles, giving 384 levels.
+export const GALLERIES = [
+  { name: 'The Aviary Hall', wing: 'West Wing', tone: 0 },
+  { name: 'Hall of Basalt', wing: 'West Wing', tone: 1 },
+  { name: 'The Lapidary', wing: 'West Wing', tone: 2 },
+  { name: 'Moonlit Cloister', wing: 'West Wing', tone: 3 },
+  { name: 'The Onyx Room', wing: 'West Wing', tone: 4 },
+  { name: 'Gallery of Tides', wing: 'West Wing', tone: 5 },
+  { name: 'The Amber Corridor', wing: 'West Wing', tone: 0 },
+  { name: 'Hall of Whispers', wing: 'West Wing', tone: 2 },
+  { name: 'The Observatory', wing: 'North Wing', tone: 1 },
+  { name: 'The Reliquary', wing: 'North Wing', tone: 4 },
+  { name: 'Hall of Masks', wing: 'North Wing', tone: 3 },
+  { name: 'The Porcelain Wing', wing: 'North Wing', tone: 5 },
+  { name: 'The Map Room', wing: 'North Wing', tone: 0 },
+  { name: 'Hall of Mirrors', wing: 'North Wing', tone: 2 },
+  { name: 'The Fossil Court', wing: 'North Wing', tone: 1 },
+  { name: 'The Ivory Stair', wing: 'North Wing', tone: 3 },
+  { name: 'The Bronze Gallery', wing: 'East Wing', tone: 4 },
+  { name: 'Hall of Hours', wing: 'East Wing', tone: 0 },
+  { name: 'The Alabaster Room', wing: 'East Wing', tone: 5 },
+  { name: 'The Sunken Vault', wing: 'East Wing', tone: 1 },
+  { name: 'The Tapestry Loft', wing: 'East Wing', tone: 2 },
+  { name: 'Hall of Echoes', wing: 'East Wing', tone: 3 },
+  { name: 'The Mineral Cabinet', wing: 'East Wing', tone: 4 },
+  { name: "The Clockmaker's Hall", wing: 'East Wing', tone: 0 },
+  { name: 'The Glass Arcade', wing: 'South Wing', tone: 5 },
+  { name: 'Hall of Constellations', wing: 'South Wing', tone: 1 },
+  { name: 'The Salt Gallery', wing: 'South Wing', tone: 2 },
+  { name: 'The Gilt Chamber', wing: 'South Wing', tone: 3 },
+  { name: 'The Herbarium', wing: 'South Wing', tone: 4 },
+  { name: 'Hall of Lanterns', wing: 'South Wing', tone: 0 },
+  { name: 'The Marble Nave', wing: 'South Wing', tone: 5 },
+  { name: 'The Curio Closet', wing: 'South Wing', tone: 2 },
+  { name: 'The Moonstone Wing', wing: 'Vault Level', tone: 1 },
+  { name: 'Hall of Trophies', wing: 'Vault Level', tone: 3 },
+  { name: 'The Velvet Rotunda', wing: 'Vault Level', tone: 4 },
+  { name: "The Scribe's Gallery", wing: 'Vault Level', tone: 0 },
+  { name: 'The Coffin Hall', wing: 'Vault Level', tone: 2 },
+  { name: 'Hall of Tides', wing: 'Vault Level', tone: 5 },
+  { name: 'The Opal Passage', wing: 'Vault Level', tone: 1 },
+  { name: 'The Bell Foundry', wing: 'Vault Level', tone: 3 },
+  { name: 'The Ivory Archive', wing: 'Attic', tone: 0 },
+  { name: 'Hall of Small Hours', wing: 'Attic', tone: 4 },
+  { name: 'The Dust Observatory', wing: 'Attic', tone: 2 },
+  { name: 'The Leaded Loft', wing: 'Attic', tone: 5 },
+  { name: 'The Rooftop Cabinet', wing: 'Attic', tone: 1 },
+  { name: 'The Keeper\'s Walk', wing: 'Attic', tone: 3 },
+  { name: 'The Last Skylight', wing: 'Attic', tone: 0 },
+  { name: 'The Moon Vault', wing: 'Attic', tone: 4 },
+];
+
+export const FLOOR_TONES = [
+  { base: '#7b654c', alt: '#705a43', line: '#5e4b36', glint: '#8d7659', rug: '#5a3f3a' },
+  { base: '#73624f', alt: '#685845', line: '#574839', glint: '#84725e', rug: '#3e4a56' },
+  { base: '#7f6a52', alt: '#735f48', line: '#614f3b', glint: '#917b61', rug: '#4c3e5a' },
+  { base: '#6f604e', alt: '#645644', line: '#544738', glint: '#81715d', rug: '#3f5248' },
+  { base: '#78614b', alt: '#6c5742', line: '#5a4735', glint: '#89725b', rug: '#5a3b46' },
+  { base: '#746651', alt: '#695c48', line: '#584d3b', glint: '#857661', rug: '#3d4b5c' },
+];
+
+export function galleryForLevel(index) {
+  const galleryIndex = Math.floor(index / 8);
+  const cycle = index % 8;
+  return { galleryIndex, cycle, gallery: GALLERIES[galleryIndex] };
+}

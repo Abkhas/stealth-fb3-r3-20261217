@@ -1,0 +1,8 @@
+{
+  "name": "moonpatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MOONPATCH — a museum-moonlight stealth game with learning statue guards.",
+  "license": "MIT"
+}
