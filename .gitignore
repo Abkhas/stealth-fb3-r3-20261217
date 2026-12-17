@@ -4,5 +4,6 @@ out/
 .tmp-eye/
 crop-cover.png
 fb-stealth-r3-transcripts.tar.gz
+fb3-stealth-r3-transcripts.tar.gz
 node_modules/
 *.log
